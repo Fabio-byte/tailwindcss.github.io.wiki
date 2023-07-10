@@ -4,3 +4,5 @@ Premetto che è un percorso di autoapprendimento indirizzato in primo luogo a me
 Mi accorgo anche che ho molte lacune di carattere programmatico, per cui sono aperto a trattare nel percorso argomenti che via via mi si dovessero presentare e di cui al pari di Tailwind, io non mi senta ancora preparato.
 
 Buona Strada :-)
+
+Relativamente a GitHub: come predisporre Visual Studio Code direttamente da quì?
